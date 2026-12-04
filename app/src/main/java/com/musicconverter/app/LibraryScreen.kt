@@ -1,3 +1,5 @@
+@file:OptIn(androidx.compose.foundation.ExperimentalFoundationApi::class)
+
 package com.musicconverter.app
 
 import androidx.activity.compose.rememberLauncherForActivityResult
