@@ -1,4 +1,4 @@
-@OptIn(ExperimentalFoundationApi::class)
+
 package com.musicconverter.app
 
 import androidx.compose.foundation.ExperimentalFoundationApi
@@ -44,6 +44,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
+@OptIn(ExperimentalFoundationApi::class)
 @Composable
 fun SearchScreen() {
     val tracks by LocalLibrary.tracks.collectAsState()
